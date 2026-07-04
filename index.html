@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Study Expert</title>
+    <meta
+      name="description"
+      content="Study Expert offers editorial-style learning experiences crafted for deep understanding and enduring focus."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Cormorant+Garamond:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="intro-overlay" id="introOverlay" aria-hidden="true">
+      <div class="intro-line"></div>
+      <div class="intro-stage">
+        <span class="intro-prefix">Study Expert</span>
+        <span class="intro-text" id="introText"></span>
+        <span class="intro-cursor" id="introCursor">_</span>
+      </div>
+    </div>
+
+    <div class="page-shell">
+      <header class="topbar reveal">
+        <a class="brand" href="#">Study Expert</a>
+        <nav class="topnav" aria-label="Primary navigation">
+          <a href="#programs" class="nav-link" data-target="programs">Programs</a>
+          <a href="#method" class="nav-link" data-target="method">Method</a>
+          <a href="#stories" class="nav-link" data-target="stories">Stories</a>
+        </nav>
+      </header>
+
+      <main>
+        <section class="hero reveal">
+          <div class="hero-copy">
+            <p class="eyebrow">Editorial learning for ambitious minds</p>
+            <h1>Study with the clarity of a great magazine and the precision of a top tutor.</h1>
+            <p class="lead">
+              We turn dense subjects into lucid, beautifully structured journeys — with sharp thinking,
+              calm pacing, and guidance that feels human at every step. The most useful <span class="discovery" data-tip="A calm system is stronger than a crowded one.">clarity</span> often arrives after a pause.
+            </p>
+            <div class="hero-note">
+              <p>Currently shaping a more immersive study experience for ambitious readers.</p>
+            </div>
+            <div class="hero-meta">
+              <div><strong>4.9/5</strong><span>student satisfaction</span></div>
+              <div><strong>12 weeks</strong><span>structured cohorts</span></div>
+              <div><strong>Live feedback</strong><span>every session</span></div>
+            </div>
+          </div>
+
+          <div class="hero-visual">
+            <div class="editorial-card notebook-card">
+              <div class="card-top">
+                <span>Draw your learning path</span>
+                <span class="dot"></span>
+              </div>
+              <div class="path-surface" id="pathSurface">
+                <div class="path-guide"></div>
+                <div class="path-progress" id="pathProgress"></div>
+                <div class="path-marker" id="pathMarker"></div>
+                <div class="path-labels">
+                  <span>Start</span>
+                  <span>Explore</span>
+                  <span>Build</span>
+                  <span>Finish</span>
+                </div>
+              </div>
+              <div class="card-caption">
+                <p class="focus-pill" id="pathPill">01 / Trace the route</p>
+                <h3 id="pathHeading">Sketch the rhythm of your study day</h3>
+                <p id="pathText">
+                  Drag across the line to reveal how a calm study system unfolds.
+                </p>
+                <div class="focus-status" id="pathStatus">
+                  <span class="focus-badge">Touch or drag</span>
+                  <span class="focus-badge">Notebook flow</span>
+                </div>
+              </div>
+              <div class="xp-pop" id="xpPop">+5 Curiosity XP</div>
+            </div>
+          </div>
+        </section>
+
+        <section class="style-section reveal">
+          <div class="style-panel">
+            <p class="eyebrow">01 / Build your study style</p>
+            <h2>What matters most to you?</h2>
+            <div class="style-options" role="list">
+              <button class="style-option is-active" type="button" data-style="marks">Better Marks</button>
+              <button class="style-option" type="button" data-style="revision">Faster Revision</button>
+              <button class="style-option" type="button" data-style="stress">Less Stress</button>
+              <button class="style-option" type="button" data-style="consistency">Daily Consistency</button>
+            </div>
+          </div>
+          <div class="style-outcome">
+            <p class="style-kicker">Recommended rhythm</p>
+            <h3 id="styleTitle">A calm, test-ready structure</h3>
+            <p id="styleText">
+              Your routine is shaped around visible progress, steady recall, and less friction.
+            </p>
+          </div>
+        </section>
+
+        <section class="split-section reveal" id="programs">
+          <div class="section-intro">
+            <p class="eyebrow">01 / Why it feels different</p>
+            <h2>Every lesson is composed like a sharp editorial feature.</h2>
+          </div>
+          <div class="feature-grid">
+            <article class="feature-block large">
+              <p>01</p>
+              <h3>Clarity first.</h3>
+              <p>
+                Complex material is broken into elegant, purposeful sequences so the mind can follow without
+                friction.
+              </p>
+            </article>
+            <article class="feature-block accent">
+              <p>02</p>
+              <h3>Measured momentum.</h3>
+              <p>We build confidence through deliberate practice, not noise.</p>
+            </article>
+            <article class="feature-block">
+              <p>03</p>
+              <h3>Precision in feedback.</h3>
+              <p>Every review points to the next decision, not a generic correction.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="notebook-section reveal">
+          <div class="notebook-panel">
+            <p class="eyebrow">02 / Notebook pages</p>
+            <h2>Every page feels like it has been opened by hand.</h2>
+            <p>
+              Margins gather notes, underlines appear in real time, and the rhythm of the layout becomes part
+              of the lesson itself.
+            </p>
+            <div class="note-stack">
+              <div class="note-card note-one">Recall first</div>
+              <div class="note-card note-two">Practice second</div>
+              <div class="note-card note-three">Reflect last</div>
+            </div>
+          </div>
+          <div class="paper-panel">
+            <div class="paper-ruler"></div>
+            <p class="paper-kicker">Open page</p>
+            <h3>Reading is not the same as learning.</h3>
+            <p>We turn attention into structure, and structure into lasting recall.</p>
+          </div>
+        </section>
+
+        <section class="story-section reveal" id="method">
+          <div class="story-panel sticky-panel">
+            <p class="eyebrow">02 / The method</p>
+            <h2>We teach by shaping attention with intention.</h2>
+            <p>
+              A thoughtful learning experience is built from rhythm, structure, and the quiet confidence of
+              knowing what matters most.
+            </p>
+          </div>
+          <div class="story-stack">
+            <article class="story-item">
+              <h3>01. Read the structure</h3>
+              <p>We begin with the spine of a topic so the detail has a place to land.</p>
+            </article>
+            <article class="story-item">
+              <h3>02. Practice with purpose</h3>
+              <p>Exercises are designed to sharpen thinking, not simply fill time.</p>
+            </article>
+            <article class="story-item">
+              <h3>03. Refine with direction</h3>
+              <p>Feedback sessions turn progress into visible momentum.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="marquee reveal">
+          <div class="marquee-track">
+            <span>Editorial study systems</span>
+            <span>High-touch guidance</span>
+            <span>Quietly ambitious learning</span>
+            <span>Designed for depth</span>
+          </div>
+        </section>
+
+        <section class="insight-section reveal" id="stories">
+          <article class="insight-card wide">
+            <p class="eyebrow">03 / Student voices</p>
+            <h3>“The first session made my revision feel lighter, cleaner, and more serious.”</h3>
+          </article>
+          <article class="insight-card">
+            <h4>Weekly focus</h4>
+            <p>One clear objective, one strong framework, one refined outcome.</p>
+          </article>
+          <article class="insight-card accent">
+            <h4>Made to last</h4>
+            <p>Our programs build durable habits for exams, essays, and independent study.</p>
+          </article>
+        </section>
+
+        <section class="cta reveal" id="contact">
+          <div class="construction-frame">
+            <div class="construction-markers">
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+            <div class="construction-copy">
+              <p class="eyebrow">04 / Under construction</p>
+              <h2>We&apos;re Building Something Better</h2>
+              <p>
+                Direct communication features are still being assembled. Until then, the experience remains
+                centered on clarity, rhythm, and thoughtful study.
+              </p>
+              <div class="construction-grid">
+                <span>Live sessions</span>
+                <span>Quiet focus</span>
+                <span>Structured progress</span>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer reveal">
+        <p>Study Expert — calm thinking, clear progress, beautiful structure.</p>
+      </footer>
+    </div>
+
+    <div class="hover-tip" id="hoverTip" aria-live="polite"></div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
